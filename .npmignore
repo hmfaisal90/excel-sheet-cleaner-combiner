@@ -1,0 +1,74 @@
+# Test files
+test.js
+test-api.js
+*.test.js
+*.spec.js
+__tests__/
+coverage/
+
+# Example files
+examples.js
+index.js
+
+# Sample data and output files
+sample-data/
+*_output.xlsx
+output/
+temp/
+tmp/
+
+# Development files
+.git/
+.gitignore
+.github/
+.vscode/
+.idea/
+*.sublime-*
+.DS_Store
+Thumbs.db
+
+# Documentation (keep README.md, exclude others)
+docs/
+*.md
+!README.md
+
+# CI/CD
+.travis.yml
+.gitlab-ci.yml
+.circleci/
+.github/workflows/
+azure-pipelines.yml
+
+# Editor files
+*.swp
+*.swo
+*~
+.editorconfig
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+dist/
+build/
+.cache/
+
+# Lock files (users should generate their own)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Misc
+node_modules/
+.npmrc
+.nvmrc
+.node-version
