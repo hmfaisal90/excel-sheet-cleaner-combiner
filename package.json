@@ -1,0 +1,55 @@
+{
+  "name": "excel-sheet-cleaner-combiner",
+  "version": "1.0.0",
+  "description": "Clean and combine multiple sheets from Excel (.xlsx) files with data cleaning capabilities",
+  "main": "lib/api.js",
+  "bin": {
+    "excel-cleaner": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "dev": "nodemon bin/cli.js",
+    "test": "node test.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "excel",
+    "xlsx",
+    "spreadsheet",
+    "data-cleaning",
+    "data-processing",
+    "excel-merge",
+    "excel-combine",
+    "clean-data",
+    "remove-duplicates",
+    "cli"
+  ],
+  "author": "Hasan Mahmud",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hmfaisal90/excel-sheet-cleaner-combiner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hmfaisal90/excel-sheet-cleaner-combiner/issues"
+  },
+  "homepage": "https://github.com/hmfaisal90/excel-sheet-cleaner-combiner#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "config.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "xlsx": "^0.18.5",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
